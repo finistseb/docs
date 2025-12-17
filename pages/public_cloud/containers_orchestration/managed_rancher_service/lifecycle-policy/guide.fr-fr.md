@@ -40,6 +40,7 @@ This schedule is subject to change and is provided for informational purposes on
 
 | Rancher version | Upstream release date | MRS release date | MRS End of support | MRS End of life |
 |-----------------|-----------------------|------------------|--------------------|-----------------|
+| 2.12            | 2025-07-31            | 2505-12-17       | 2026-07            | 2026-10         |
 | 2.11            | 2025-03-31            | 2025-08-14       | 2026-04            | 2026-06         |
 | 2.10            | 2024-11-19            | 2025-01-30       | 2025-11            | 2026-Q1         |
 
@@ -61,6 +62,7 @@ Depending on the version of Rancher, the OVHcloud Managed Kubernetes Service (MK
 - **Rancher 2.9.x** -> MKS 1.28 to 1.30
 - **Rancher 2.10.x** -> MKS 1.28 to 1.31
 - **Rancher 2.11.x** -> MKS 1.30 to 1.32
+- **Rancher 2.12.x** -> MKS 1.31 to 1.33
 
 #### Support
 
